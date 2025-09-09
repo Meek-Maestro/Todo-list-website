@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: rgba(36, 34, 185, 0.7);
+    padding: 10px;
+}
+
+.logoutbtn {
+    background-color: inherit;
+    border: 0;
+    color: white;
+    font-weight: 600;
+    font-size: medium;
+}
+
+main {
+    height: calc(100vh - 50px);
+    width: 100%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 10px;
+    width: 60vw;
+    height: 70vh;
+    background-color: rgb(128, 128, 128, 0.1);
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 4px rgb(128, 128, 128, 0.3);
+}
+
+h5 {
+    font-size: large;
+    text-align: center;
+    color: rgba(36, 34, 185, 0.7);
+    text-decoration: underline;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 20px;
+    border: none;
+    font-size: 16px;
+    flex-grow: 1.5;
+}
+
+input[type="text"]:focus {
+    outline: none;
+}
+
+.btnAdd {
+    border: none;
+    padding: 10px;
+    color: white;
+    background-color: rgb(0, 0, 255, 0.7);
+    font-weight: 600;
+    height: 40px;
+}
+
+.input-holder {
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    display: flex;
+    flex-grow: 0.5;
+    align-items: center;
+}
+
+#listTray {
+    height: 60%;
+    overflow-y: auto;
+}
+
+.listItem {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    align-items: center;
+    background-color: rgb(249, 248, 248, 0.7);
+}
+
+.checkBox {
+    height: 40px;
+}
+
+.taskText {
+    margin-right: 10px;
+    text-align: justify;
+    line-height: 1.5;
+    margin-left: 10px;
+}
+
+.deleteBtn {
+    color: red;
+    border: none;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+.editBtn {
+    margin-left: auto;
+    border: none;
+    font-weight: 600;
+    color: rgb(0, 0, 255, 0.7);
+}
+
+.editMode {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.saveChangesBtn {
+    border: none;
+    color: rgb(0, 128, 0, 0.8);
+    font-weight: 600;
+    border-radius: 2px;
+    margin-top: 10px;
+}
+.cancel {
+    color: red;
+    border: none;
+     font-weight: 600;
+     margin-left: 10px;
+     margin-top: 10px;
+}
+.completed{
+    text-decoration: line-through;
+    color: green;
+}
+.notCompleted{
+    text-decoration: none;
+}

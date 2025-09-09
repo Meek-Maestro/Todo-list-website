@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="/styles/auth.css" />
+  </head>
+  <body>
+    <form onsubmit="return login(event)">
+      <h3>Login</h3>
+      <input
+        required
+        id="userName"
+        placeholder="Input your User Name"
+        type="text"
+      />
+      <input
+        required
+        id="password"
+        placeholder="Input your Password"
+        type="password"
+      />
+      <label>Don't have an account? <a href="/template/signup.html">Sign up</a></label>
+      <button>Login</button>
+    </form>
+    <script src="/script/login.js">
+    </script>
+  </body>
+</html>

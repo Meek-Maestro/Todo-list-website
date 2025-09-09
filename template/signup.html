@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up</title>
+    <link rel="stylesheet" href="/styles/auth.css" />
+  </head>
+  <body>
+    <form onsubmit="return handleSignup(event)">
+      <h3>Sign Up</h3>
+      <input required id="fullName" placeholder="Input your full Name" type="text" />
+      <input required id="userName" placeholder="Input your Username" type="text" />
+      <input required id="email" placeholder="Input your Email" type="email" />
+      <input required id="password" placeholder="Input your Password" type="password" />
+      <input required id="dateOfBirth" placeholder="Input your Date of birth" type="date" />
+      <label>
+        Already have an account?
+        <a href="/template/login.html">Login</a>
+      </label>
+      <button type="submit">Submit</button>
+    </form>
+    <script src="/script/signup.js"></script>
+  </body>
+</html>

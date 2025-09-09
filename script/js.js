@@ -1,0 +1,23 @@
+let task = [
+    {
+        task:"Task 1",
+        completed:false
+    },
+    {
+        task:"Task 2",
+        completed:false
+    },
+    {
+        task:"Task 3",
+        completed:false
+    }
+]
+
+let text = ""
+task.forEach((data, index)=>{ 
+    
+})
+
+
+
+
